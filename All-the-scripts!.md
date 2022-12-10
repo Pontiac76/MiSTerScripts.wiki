@@ -70,17 +70,18 @@ The CIFS scripts provided by the MiSTer development team mounts the network shar
 When you launch a core and go to mount an image, and if the share exists for that share, you'll see a _Network path you can go into.  This now points to your NAS.
 
 # Why not use.....
-**SD Cards**
+## SD Cards
+
 They fail, they're slow, and I don't trust them.  They do have a lifespan, and that span DOES vary.  Quality is of absolute importance, but when you can pick up a small SD card on the cheap, then put the relevant information somewhere else and still have it accessible in most situations, why would you keep important data on something that can fail?
 
 SD cards are "ok" for devices that are mostly read only operating systems.  If you're moving files around, writing data, updating the cores, etc, etc, wear is going to happen in the circuitry itself.
 
-**USB Sticks**
+## USB Sticks
 Although convinient, I prefer to not have to unplug and plug in sticks frequently.  MOST MiSTer users I admit keep their DE10s wide open with specific cases built to allow for easy access to the USB ports just to keep the small aesthetic.  I get it, and I understand that.  I, however, do not like the look of having wires and sticks spider out from the case, so I 3D Printed my own wide fat case that hides the cables, which then makes it more difficult to deal with USB sticks.
 
 Not to mention, wear and tear can occur on both the MiSTer and the stick itself.  I'm ALL about longevity and if I can have a solution where the wear and tear hits ZERO, I'm aiming for that.
 
-**SSD Drives**
-Depending on the USB stick, you're going to run into saturaing the USB bus itself.  SSD drives are seriously fast, yes, but, because of USB2.0 speed limitations, you're not getting the same price to performance ratio as you'd get with a half decent USB stick of matching size.
+## SSD Drives
+Depending on the speed of a USB stick, you're going to run into saturating the USB bus itself.  SSD drives are seriously faster than USB sticks.  But, because of USB2 speed limitations, you're not getting the same price to performance ratio as you'd get with a half decent USB stick of matching size.  If the fastest USB stick is slower than the slowest of any SSD drive, and if that fastest USB stick is still not performing at its fastest bit rate, then SSDs aren't going to be as performant as they can be.
 
 Depending on the SSD drive, you'll also be looking at current (power) limitations that could brown out or cause data problems.
