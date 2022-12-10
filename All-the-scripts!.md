@@ -20,8 +20,7 @@ I do not have any direct Rights to the name MiSTer.
 
 ## Pros/Cons to NAS
 ### Pros
-* Your remote storage, Windows, Linux, or propriatary NAS, is probably going to be bigger and faster than your SD card or USB stick.
-* - You can keep full sized disk images (Floppy/Hard Drive) and ISOs on your NAS and access them that way rather than eat up space on your SD card
+* Your remote storage, Windows, Linux, or proprietary NAS, is probably going to be bigger and faster than your SD card or USB stick. _(You can keep full sized disk images (Floppy/Hard Drive) and ISOs on your NAS and access them that way rather than eat up space on your SD card)_
 * If you're running on a GigE network, you'll be reading files faster than your SD card or USB stick.
 * You can manage the files without having the MiSTer on since the shares are on your NAS and not on the MiSTer
 * There's no physical attention your MiSTer is going to need (No removing USB sticks)
@@ -42,7 +41,7 @@ How that's done exactly, that's not in the scope of this document.
 #### MiSTer CIFS Mounts
 Edit the /media/fat/Scripts/cifs_mount.sh script and configure the essentials;
 
-* **SERVER** is the IP or FQDN (If you have DNS setup correctly) for the server you're connecting to
+* **SERVER** is the IP or hostname or FQDN/Fully Qualified Domain Name (If you have DNS setup correctly) for the server you're connecting to
 * **SHARE** is the mount point on the server.  So \\YourHost is what SERVER is, while SHARE would be \\YourHost\SHARE
 * **SHARE_DIRECTORY** is the directory structure within SHARE.  I have this defined as games/Network as an example and proceed to use below.
 * **USERNAME** and **PASSWORD** are set as you defined them when creating the share on the server.
@@ -65,7 +64,7 @@ The script will
 - - So if you have a path \\YourServer\MiSTer\games\Network\AO486 the script will create a Symlink to that path named /media/fat/games/AO486/_Network
 
 ## MiSTer CIFS mount/unmount
-The cifs scripts provided by the MiSTer development team mounts the network shares to /media/nas
+The CIFS scripts provided by the MiSTer development team mounts the network shares to /media/nas
 
 ## In the cores
 When you launch a core and go to mount an image, and if the share exists for that share, you'll see a _Network path you can go into.  This now points to your NAS.
