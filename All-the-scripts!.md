@@ -20,17 +20,17 @@ I do not have any direct Rights to the name MiSTer.
 
 ## Pros/Cons to NAS
 ### Pros
-- Your remote storage, Windows, Linux, or propriatary NAS, is probably going to be bigger and faster than your SD card or USB stick.
-- - You can keep full sized disk images (Floppy/Hard Drive) and ISOs on your NAS and access them that way rather than eat up space on your SD card
-- If you're running on a GigE network, you'll be reading files faster than your SD card or USB stick.
-- You can manage the files without having the MiSTer on since the shares are on your NAS and not on the MiSTer
-- There's no physical attention your MiSTer is going to need (No removing USB sticks)
-- Updates act in real time as it gets as far as your MiSTer is concerned (You may need to just leave then go back into the _Network directory)
-- SD cards fail more frequently than a proper NAS
+* Your remote storage, Windows, Linux, or propriatary NAS, is probably going to be bigger and faster than your SD card or USB stick.
+* - You can keep full sized disk images (Floppy/Hard Drive) and ISOs on your NAS and access them that way rather than eat up space on your SD card
+* If you're running on a GigE network, you'll be reading files faster than your SD card or USB stick.
+* You can manage the files without having the MiSTer on since the shares are on your NAS and not on the MiSTer
+* There's no physical attention your MiSTer is going to need (No removing USB sticks)
+* Updates act in real time as it gets as far as your MiSTer is concerned (You may need to just leave then go back into the _Network directory)
+* SD cards fail more frequently than a proper NAS
 
 ### Cons
-- You're bound to running this on your LAN.
-- You need to have a working network connection to your server
+* You're bound to running this on your LAN.
+* You need to have a working network connection to your server
 
 ## Setup
 ### Network share
@@ -42,11 +42,11 @@ How that's done exactly, that's not in the scope of this document.
 #### MiSTer CIFS Mounts
 Edit the /media/fat/Scripts/cifs_mount.sh script and configure the essentials;
 
-**SERVER** is the IP or FQDN (If you have DNS setup correctly) for the server you're connecting to
-**SHARE** is the mount point on the server.  So \\YourHost is what SERVER is, while SHARE would be \\YourHost\SHARE
-**SHARE_DIRECTORY** is the directory structure within SHARE.  I have this defined as games/Network as an example and proceed to use below.
-**USERNAME** and **PASSWORD** are set as you defined them when creating the share on the server.
-**DOMAIN** I set to ".".  My NAS requires this for some reason.
+* **SERVER** is the IP or FQDN (If you have DNS setup correctly) for the server you're connecting to
+* **SHARE** is the mount point on the server.  So \\YourHost is what SERVER is, while SHARE would be \\YourHost\SHARE
+* **SHARE_DIRECTORY** is the directory structure within SHARE.  I have this defined as games/Network as an example and proceed to use below.
+* **USERNAME** and **PASSWORD** are set as you defined them when creating the share on the server.
+* **DOMAIN** I set to ".".  My NAS requires this for some reason.
 
 With the assumption that your NFS mount has a path \\YourServer\MiSTER as the root UNC path, create directories literally named "games" and then in there, "Network".
 
