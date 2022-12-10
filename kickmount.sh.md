@@ -1,25 +1,24 @@
-# kickmount.sh
-## About
+# About
 This script re-logs onto your CIFS mount.
 This script does not handle authentication to your CIFS
 I run this out of the /root directory when needed.
 
-## Requirements
+# Requirements
 This script relies on the script from the MiSTer-devel scripts.
 https://github.com/MiSTer-devel/CIFS_MiSTer
 
-## Recommendations
+# Recommendations
 It is HIGHLY recommended to run on your Local Area Network via a hard-wired setup, and not over WiFi, and not over the Internet via a VPN.
 
 That isn't to say you can't use WiFi or the Internet, but they're not as stable connections as a wire.
 
-## License
+# License
 This is Public Domain, MIT, whatever.  I'll never take someone to court when the documentation is longer than the BASH script. ;)  If you use it, let me know, I'd like to hear about it, but it's ABSOLUTELY not a requirement!
 
 I do not have any direct Rights to the name MiSTer.
 
-## Pros/Cons to NAS
-### Pros
+# Pros/Cons to using NAS/Remote Storage
+## Pros
 * Your remote storage, Windows, Linux, or proprietary NAS, is probably going to be bigger and faster than your SD card or USB stick. _(You can keep full sized disk images (Floppy/Hard Drive) and ISOs on your NAS and access them that way rather than eat up space on your SD card)_
 * If you're running on a GigE network, you'll be reading files faster than your SD card or USB stick.
 * You can manage the files without having the MiSTer on since the shares are on your NAS and not on the MiSTer
@@ -27,18 +26,18 @@ I do not have any direct Rights to the name MiSTer.
 * Updates act in real time as it gets as far as your MiSTer is concerned (You may need to just leave then go back into the _Network directory)
 * SD cards fail more frequently than a proper NAS
 
-### Cons
+## Cons
 * You're bound to running this on your LAN.
 * You need to have a working network connection to your server
 
-## Setup
-### Network share
-#### NAS Setup
+# Setup
+## Network share
+### NAS Setup
 This is going to vary wildly between systems.  You're basically creating a Windows Share, or a Linux Mount with either NFS (Network File Storage) or Samba mount or whatever flavour of naming convention there is out there.  Essentially you're telling your OS that you want to share a directory out to the rest of the network.
 
 How that's done exactly, that's not in the scope of this document.
 
-#### MiSTer CIFS Mounts
+### MiSTer CIFS Mounts
 Edit the /media/fat/Scripts/cifs_mount.sh script and configure the essentials;
 
 * **SERVER** is the IP or hostname or FQDN/Fully Qualified Domain Name (If you have DNS setup correctly) for the server you're connecting to
@@ -55,7 +54,7 @@ You will effectively have something like:
 
 Within this Network directory, create directories (Case sensitive) that match the directories in the /media/fat/games directory on your MiSTer.
 
-### Script activities
+# Script activities
 The script will
 - Delete all _Network SymLinks found in /media/fat/games/  (SPECIFICALLY {Underscore}Network) 
 - - This does not remove any actual content, just a pointer to the network share.
@@ -63,16 +62,18 @@ The script will
 - With the list of the directories in games\Network the script will create the matching _Network symlink in the fat/games/{FoundDir} directory.
 - - So if you have a path \\YourServer\MiSTer\games\Network\AO486 the script will create a Symlink to that path named /media/fat/games/AO486/_Network
 
-## MiSTer CIFS mount/unmount
+# MiSTer CIFS mount/unmount
 The CIFS scripts provided by the MiSTer development team mounts the network shares to /media/nas
 
-## In the cores
+# In the cores
 When you launch a core and go to mount an image, and if the share exists for that share, you'll see a _Network path you can go into.  This now points to your NAS.
+
+***
 
 # Why not use.....
 ## SD Cards
 
-They fail, they're slow, and I don't trust them.  They do have a lifespan, and that span DOES vary.  Quality is of absolute importance, but when you can pick up a small SD card on the cheap, then put the relevant information somewhere else and still have it accessible in most situations, why would you keep important data on something that can fail?
+They fail, they're slow, and I don't trust them.  They're not designed to be used for something that holds any kind of operating system that can do heavy writing.  They do have a lifespan, and yes that span DOES vary.  Quality is of absolute importance, but when you can pick up a small SD card on the cheap, then put the relevant information somewhere else and still have it accessible in most situations, why would you keep important data on something that can fail?
 
 SD cards are "ok" for devices that are mostly read only operating systems.  If you're moving files around, writing data, updating the cores, etc, etc, wear is going to happen in the circuitry itself.
 
