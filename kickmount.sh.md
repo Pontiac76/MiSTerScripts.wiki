@@ -1,10 +1,12 @@
 # About
 This script re-logs onto your CIFS mount.
-This script does not handle authentication to your CIFS
+This script does not handle authentication to your CIFS.
+
 I run this out of the /root directory when needed.
 
 # Requirements
 This script relies on the script from the MiSTer-devel scripts.
+
 https://github.com/MiSTer-devel/CIFS_MiSTer
 
 # Recommendations
